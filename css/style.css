@@ -1,3 +1,8 @@
+/* BẢNG MÀU */
+:root{--c-50:242 255 255;--c-100:230 255 255;--c-200:213 253 253;--c-300:194 238 240;--c-400:143 198 210;--c-500:106 163 181;--c-600:22 104 138;--c-700:12 87 118;--c-800:3 38 74;--c-900:0 28 68;--c-950:0 20 51;--b-50:242 255 255;--b-100:188 254 254;--b-400:188 254 254;--b-500:45 153 174;--b-600:12 87 118;--b-700:12 87 118;--b-800:3 38 74;--b-900:0 28 68;--amber:248 218 224;--on-accent:0 28 68;color-scheme:dark}
+:root[data-theme="orange"]{--c-50:31 41 55;--c-100:31 41 55;--c-200:31 41 55;--c-300:65 72 84;--c-400:87 94 102;--c-500:109 114 122;--c-600:253 192 136;--c-700:254 219 182;--c-800:255 246 234;--c-900:255 251 245;--c-950:255 251 245;--b-50:31 41 55;--b-100:31 41 55;--b-400:194 65 12;--b-500:251 146 60;--b-600:194 65 12;--b-700:194 65 12;--b-800:255 237 213;--b-900:255 251 245;--amber:194 65 12;--on-accent:31 41 55;color-scheme:light}
+:root[data-theme="indigo"]{--c-50:30 27 75;--c-100:30 27 75;--c-200:30 27 75;--c-300:63 60 102;--c-400:84 83 120;--c-500:106 105 138;--c-600:176 186 252;--c-700:205 213 254;--c-800:240 243 255;--c-900:248 250 255;--c-950:248 250 255;--b-50:30 27 75;--b-100:30 27 75;--b-400:67 56 202;--b-500:129 140 248;--b-600:67 56 202;--b-700:67 56 202;--b-800:224 231 255;--b-900:248 250 255;--amber:67 56 202;--on-accent:30 27 75;color-scheme:light}
+:root[data-theme="teal"]{--c-50:11 42 36;--c-100:11 42 36;--c-200:11 42 36;--c-300:46 73 68;--c-400:70 94 89;--c-500:94 115 111;--c-600:112 218 204;--c-700:167 238 226;--c-800:232 250 246;--c-900:247 250 249;--c-950:247 250 249;--b-50:11 42 36;--b-100:11 42 36;--b-400:15 118 110;--b-500:20 184 166;--b-600:15 118 110;--b-700:15 118 110;--b-800:204 251 241;--b-900:247 250 249;--amber:15 118 110;--on-accent:11 42 36;color-scheme:light}
         /*STARTUP SCREEN*/
         #startupIcon,
         #startupTitle,
@@ -45,18 +50,18 @@
             height: 6px;
         }
         ::-webkit-scrollbar-track {
-            background: #0f172a;
+            background: rgb(var(--c-900));
         }
         ::-webkit-scrollbar-thumb {
-            background: #334155;
+            background: rgb(var(--c-700));
             border-radius: 4px;
         }
         ::-webkit-scrollbar-thumb:hover {
-            background: #0284c7;
+            background: rgb(var(--b-500));
         }
         .fpl-paper {
-            background-color: #0d1527;
-            border-left: 4px solid #0284c7;
+            background-color: rgb(var(--c-950));
+            border-left: 4px solid rgb(var(--b-500));
         }
         @media print {
             .no-print {
@@ -98,7 +103,7 @@
             justify-content: center;
             border: none;
             background: transparent;
-            color: #94a3b8;
+            color: rgb(var(--c-400));
             font-size: 20px;
             line-height: 1;
             cursor: pointer;
@@ -106,8 +111,8 @@
             transition: all 0.15s ease;
         }
         .clear-input-btn:hover {
-            color: #f8fafc;
-            background: rgba(148, 163, 184, 0.15);
+            color: rgb(var(--c-100));
+            background: rgb(var(--c-500) / 0.15);
         }
         .clear-input-btn.hidden {
             display: none;
@@ -122,19 +127,19 @@
     padding: 10px 12px;
     margin-bottom: 4px;
     border-radius: 10px;
-    color: #94a3b8;
+    color: rgb(var(--c-400));
     font-size: 12px;
     font-weight: 600;
     transition: all 0.2s ease;
     text-align: left;
 }
 .settings-tab:hover {
-    background: rgba(51, 65, 85, 0.6);
-    color: #e2e8f0;
+    background: rgb(var(--c-700) / 0.6);
+    color: rgb(var(--c-200));
 }
 .settings-tab.active {
-    background: rgba(14, 165, 233, 0.15);
-    color: #38bdf8;
+    background: rgb(var(--b-500) / 0.15);
+    color: rgb(var(--b-400));
 }
 .settings-tab i {
     width: 16px;
@@ -143,7 +148,7 @@
 /* Login Screen Background */
 #loginScreen {
     background-image:
-        linear-gradient(rgba(2, 6, 23, 0.45), rgba(2, 6, 23, 0.45)),
+        linear-gradient(rgb(var(--c-950) / 0.45), rgb(var(--c-950) / 0.45)),
         url("../assets/loginbackground.jpg");
 
     background-size: cover;
@@ -164,10 +169,10 @@
     backface-visibility: hidden;
 }
 .save-tile-front {
-    background: #facc15;
+    background: rgb(var(--b-500));
 }
 .save-tile-back {
-    background: #22c55e;
+    background: rgb(var(--b-600));
     transform: rotateX(180deg);
 }
 .save-tile.flipped {
@@ -180,7 +185,7 @@
         transform 150ms ease;
 }
 .save-button.saved {
-    background-color: #22c55e;
+    background-color: rgb(var(--b-600));
     color: white;
 }
 .save-button.saved i {
@@ -189,9 +194,9 @@
 /* SAVE BUTTON - PCB STYLE */
 .save-pcb-button {
     position: relative;
-    background: #0f766e;
+    background: rgb(var(--b-600));
     box-shadow:
-        0 8px 20px rgba(15, 118, 110, 0.20);
+        0 8px 20px rgb(var(--b-600) / 0.20);
     transition:
         background-color 350ms ease,
         box-shadow 350ms ease;
@@ -204,7 +209,7 @@
     transition:
         opacity 350ms ease;
 }
-.pcb-trace {position: absolute;display: block;height: 1px;background: #5eead4; box-shadow: 0 0 5px rgba(94, 234, 212, 0.9);
+.pcb-trace {position: absolute;display: block;height: 1px;background: rgb(var(--b-500)); box-shadow: 0 0 5px rgb(var(--b-500) / 0.9);
     opacity: 0;
     transform-origin: left center;
     transition: opacity 350ms ease, box-shadow 350ms ease;
@@ -289,9 +294,9 @@
     width: 5px;
     height: 5px;
     border-radius: 50%;
-    background: #5eead4;
+    background: rgb(var(--b-500));
     box-shadow:
-        0 0 7px rgba(94, 234, 212, 0.95);
+        0 0 7px rgb(var(--b-500) / 0.95);
     opacity: 0;
     transform: scale(0.7);
     transition:
@@ -332,9 +337,9 @@
     bottom: -2px;
 }
 .save-pcb-button:hover {
-    background: #0d9488;
+    background: rgb(var(--b-500));
     box-shadow:
-        0 8px 28px rgba(20, 184, 166, 0.35);
+        0 8px 28px rgb(var(--b-500) / 0.35);
 }
 .save-pcb-button:hover .pcb-circuit {
     opacity: 1;
@@ -342,13 +347,13 @@
 .save-pcb-button:hover .pcb-trace {
     opacity: 0.75;
     box-shadow:
-        0 0 6px rgba(94, 234, 212, 0.85);
+        0 0 6px rgb(var(--b-500) / 0.85);
 }
 .save-pcb-button:hover .pcb-node {
     opacity: 1;
     transform: scale(1.2);
     box-shadow:
-        0 0 9px rgba(94, 234, 212, 1);
+        0 0 9px rgb(var(--b-500) / 1);
 }
 .trace-1,
 .trace-6 {
@@ -407,7 +412,7 @@
     gap: 6px;
     padding: 0 9px;
     border-radius: 9px;
-    color: #94a3b8;
+    color: rgb(var(--c-400));
     font-family: "Inter", sans-serif;
     font-size: 11px;
     font-weight: 600;
@@ -444,8 +449,8 @@
         transform 0.35s ease;
 }
 .right-tab:hover {
-    color: #e2e8f0;
-    background: rgba(51, 65, 85, 0.65);
+    color: rgb(var(--c-200));
+    background: rgb(var(--c-700) / 0.65);
     transform: translateY(-1px);
 }
 .right-tab:hover i {
@@ -456,9 +461,9 @@
     padding-left: 12px;
     padding-right: 12px;
     color: white;
-    background: rgb(2, 132, 199);
+    background: rgb(var(--b-600));
     box-shadow:
-        0 4px 12px rgba(2, 132, 199, 0.20),
+        0 4px 12px rgb(var(--b-600) / 0.20),
         inset 0 1px 0 rgba(255,255,255,0.12);
     animation: tabActivate 0.35s ease-out;
 }
@@ -493,3 +498,16 @@
     0% {        transform: scaleX(0);        opacity: 0;    }
     100% {        transform: scaleX(1);        opacity: 1;    }
 }
+
+/* Chữ trên nền sáng */
+html[data-mode="light"] .text-white:not(.bg-brand-600):not(.bg-red-600):not(.bg-emerald-600):not(.bg-amber-600):not(.bg-gradient-to-r),
+html[data-mode="light"] .hover\:text-white:hover { color: rgb(var(--c-100)); }
+html[data-mode="light"] :is(.text-emerald-300, .text-emerald-400) { color: #047857; }
+html[data-mode="light"] :is(.text-red-300, .text-red-400) { color: #b91c1c; }
+html[data-mode="light"] :is(.text-cyan-300, .text-cyan-400, .text-blue-400, .text-sky-400) { color: rgb(var(--b-400)); }
+#pointAddMenu, #item18PointMenu { border-color: rgb(var(--b-500)); }
+#pointAddMenu button:hover, #item18PointMenu button:hover { background: rgb(var(--b-500) / .25); }
+.theme-option { border: 1px solid rgb(var(--c-600)); border-radius: 10px; padding: 10px; text-align: left; font-size: 12px; font-weight: 600; color: rgb(var(--c-200)); }
+.theme-option.on { border-color: rgb(var(--b-500)); box-shadow: 0 0 0 2px rgb(var(--b-500)); }
+.theme-option span { display: flex; margin-top: 6px; }
+.theme-option i { flex: 1; height: 16px; border: 1px solid rgb(var(--c-600)); }
